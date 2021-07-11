@@ -1,0 +1,1 @@
+Yes you can have two pages.
